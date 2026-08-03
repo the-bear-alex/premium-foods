@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ============================================================
+     SECTION 0: PAGE INFO — change this for every client
+============================================================ -->
+<title>Premium | Coffee & Kitchen</title>
+<meta name="description" content="Premium — a considered coffee house serving hand-pulled espresso and a small evening kitchen menu.">
+
+<!-- Fonts: a tall, high-fashion display face for headlines,
+     paired with a clean modern sans for everything else -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     SECTION 1: NAVIGATION — "catalog index" style, numbered links
+     - The ◆ mark next to the logo is this template's signature
+       emblem (change its color/shape in style.css → --emblem)
+============================================================ -->
+<header class="site-header" id="siteHeader">
+  <nav class="navbar">
+    <a href="#top" class="logo"><span class="emblem"></span>Premium</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#menu"><span class="nav-num">01</span>Menu</a></li>
+      <li><a href="#about"><span class="nav-num">02</span>About</a></li>
+      <li><a href="#gallery"><span class="nav-num">03</span>Gallery</a></li>
+      <li><a href="#visit"><span class="nav-num">04</span>Visit</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ============================================================
+       SECTION 2: HERO — centered oversized type + an offset framed
+       photo, layered collage-style instead of a plain split
+       - Swap the photo in style.css under .hero-frame img (below)
+       - The huge faint "01" behind the headline is a ghost numeral
+         — this template's other signature device. It repeats
+         (with different numbers) behind every section heading.
+  ============================================================ -->
+  <section class="hero">
+    <p class="ghost-num" aria-hidden="true">01</p>
+    <div class="hero-text reveal">
+      <p class="eyebrow"><span class="emblem"></span>Est. 2024 — Downtown</p>
+      <h1>Coffee, after dark.</h1>
+      <p class="hero-sub">Hand-pulled espresso, natural wine, and a short evening kitchen menu. Open late, unhurried always.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">View Menu</a>
+        <a href="#about" class="btn btn-line">Our Story <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+
+    <figure class="hero-frame reveal">
+      <img src="https://images.unsplash.com/photo-1481833761820-0509d3217039?w=700&q=80" alt="Interior of Vesper House at night" loading="lazy">
+      <figcaption>No. 01 — Interior</figcaption>
+    </figure>
+  </section>
+
+  <!-- ============================================================
+       SECTION 3: MENU — a numbered catalog list with round,
+       framed photos. This is the structural signature of this
+       template: neither a photo grid nor a plain text row, but a
+       numbered list with a small circular "portrait" photo.
+       Copy one whole <li class="menu-row"> to add an item.
+  ============================================================ -->
+  <section class="menu-section" id="menu">
+    <div class="section-heading reveal">
+      <p class="ghost-num" aria-hidden="true">02</p>
+      <p class="eyebrow"><span class="emblem"></span>The Menu</p>
+      <h2>What We're Pouring</h2>
+    </div>
+
+    <div class="menu-filters" id="menuFilters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="coffee">Coffee</button>
+      <button class="filter-btn" data-filter="food">Kitchen</button>
+      <button class="filter-btn" data-filter="pastry">Sweets</button>
+    </div>
+
+    <ul class="menu-list reveal" id="menuGrid">
+
+      <!-- MENU ROW — copy this whole <li> block to add a new item -->
+      <li class="menu-row" data-category="coffee">
+        <span class="menu-num">01</span>
+        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=200&q=80" alt="Espresso shot" loading="lazy">
+        <div class="menu-row-body">
+          <div class="menu-row-title">
+            <h3>Double Espresso</h3>
+            <span class="price">$4.50</span>
+          </div>
+          <p class="ingredients">Hand-pulled, dark roast, served neat</p>
+        </div>
+      </li>
+
+      <li class="menu-row" data-category="coffee">
+        <span class="menu-num">02</span>
+        <img src="https://images.unsplash.com/photo-1587734195503-904fca47e0d9?w=200&q=80" alt="Matcha latte" loading="lazy">
+        <div class="menu-row-body">
+          <div class="menu-row-title">
+            <h3>Evening Matcha</h3>
+            <span class="price">$6.50</span>
+          </div>
+          <p class="ingredients">Ceremonial grade, oat milk, lightly sweetened</p>
+        </div>
+      </li>
+
+      <li class="menu-row" data-category="food">
+        <span class="menu-num">03</span>
+        <img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=200&q=80" alt="Plated food" loading="lazy">
+        <div class="menu-row-body">
+          <div class="menu-row-title">
+            <h3>Late Night Plate</h3>
+            <span class="price">$16.00</span>
+          </div>
+          <p class="ingredients">Chef's choice, changes nightly, ask your server</p>
+        </div>
+      </li>
+
+      <li class="menu-row" data-category="pastry">
+        <span class="menu-num">04</span>
+        <img src="https://images.unsplash.com/photo-1517705008128-361805f42e00?w=200&q=80" alt="Pastry" loading="lazy">
+        <div class="menu-row-body">
+          <div class="menu-row-title">
+            <h3>Dark Chocolate Torte</h3>
+            <span class="price">$8.00</span>
+          </div>
+          <p class="ingredients">Flourless, sea salt, whipped crème fraîche</p>
+        </div>
+      </li>
+
+      <li class="menu-row" data-category="coffee">
+        <span class="menu-num">05</span>
+        <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=200&q=80" alt="Coffee cup" loading="lazy">
+        <div class="menu-row-body">
+          <div class="menu-row-title">
+            <h3>Cortado</h3>
+            <span class="price">$5.25</span>
+          </div>
+          <p class="ingredients">Equal parts espresso and steamed milk</p>
+        </div>
+      </li>
+
+      <li class="menu-row" data-category="food">
+        <span class="menu-num">06</span>
+        <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?w=200&q=80" alt="Coffee and small plate" loading="lazy">
+        <div class="menu-row-body">
+          <div class="menu-row-title">
+            <h3>Cheese & Charcuterie</h3>
+            <span class="price">$18.00</span>
+          </div>
+          <p class="ingredients">Selected daily, served with warm bread</p>
+        </div>
+      </li>
+      <!-- END MENU ROW -->
+
+    </ul>
+  </section>
+
+  <!-- ============================================================
+       SECTION 4: ABOUT — same layered frame treatment as the hero,
+       mirrored to the other side, with a large pull-quote
+  ============================================================ -->
+  <section class="about-section" id="about">
+    <figure class="about-frame reveal">
+      <img src="https://images.unsplash.com/photo-1521305916504-4a1121188589?w=700&q=80" alt="Inside Premium" loading="lazy">
+      <figcaption>No. 02 — The Room</figcaption>
+    </figure>
+    <div class="about-content reveal">
+      <p class="ghost-num" aria-hidden="true">03</p>
+      <p class="eyebrow"><span class="emblem"></span>Our Story</p>
+      <h2>"The best hour is the one nobody's rushing."</h2>
+      <p>Premium Foods opens when the working day winds down. Espresso pulled slow, plates built to share, a room meant for staying a while. This is coffee for the evening crowd.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 5: GALLERY — uniform grid, every photo the same
+       size, each with the same thin double-line frame as the hero
+  ============================================================ -->
+  <section class="gallery-section" id="gallery">
+    <div class="section-heading reveal">
+      <p class="ghost-num" aria-hidden="true">04</p>
+      <p class="eyebrow"><span class="emblem"></span>A Peek Inside</p>
+      <h2>The Space</h2>
+    </div>
+    <div class="gallery-grid reveal">
+      <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=600&q=80" alt="Coffee counter" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?w=600&q=80" alt="Café interior" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=600&q=80" alt="Seating area" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1524350876685-274059332603?w=600&q=80" alt="Café detail" loading="lazy">
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 6: VISIT / HOURS / CONTACT FORM
+  ============================================================ -->
+  <section class="visit-section" id="visit">
+    <div class="visit-info reveal">
+      <p class="ghost-num" aria-hidden="true">05</p>
+      <p class="eyebrow"><span class="emblem"></span>Come Sit With Us</p>
+      <h2>Visit</h2>
+      <p class="address">123 Fake Boulevard<br>Fakeston, US 88777</p>
+      <ul class="hours">
+        <li><span>Mon – Thu</span><span>4:00pm – 11:00pm</span></li>
+        <li><span>Fri – Sat</span><span>4:00pm – 1:00am</span></li>
+        <li><span>Sunday</span><span>Closed</span></li>
+      </ul>
+      <p class="contact-line">(888) 555-0134 &nbsp;·&nbsp; hello@premiumfoods.com</p>
+    </div>
+
+    <form class="contact-form reveal" id="contactForm">
+      <h3>Send us a message</h3>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+
+      <button type="submit" class="btn btn-primary">Send Message</button>
+      <p class="form-status" id="formStatus" aria-live="polite"></p>
+    </form>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     SECTION 7: FOOTER
+============================================================ -->
+<footer class="site-footer">
+  <p class="footer-logo"><span class="emblem"></span>Premium</p>
+  <div class="footer-social">
+    <a href="#" aria-label="Instagram">Instagram</a>
+    <a href="#" aria-label="Facebook">Facebook</a>
+  </div>
+  <p class="footer-copy">&copy; <span id="year"></span> Premium. All rights reserved.</p>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
